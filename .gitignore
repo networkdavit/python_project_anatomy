@@ -1,0 +1,20 @@
+# секреты и окружение — в репозиторий не попадают
+.env
+.venv/
+
+# кэш Python
+__pycache__/
+*.py[cod]
+
+# выгрузки данных: образец sample_logs.csv храним, реальные выгрузки — нет
+data/*
+!data/sample_logs.csv
+
+# результаты работы
+reports/
+*.log
+
+# артефакты сборки pip
+*.egg-info/
+build/
+dist/

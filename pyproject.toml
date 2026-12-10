@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "threat-report"
+version = "1.2.0"
+description = "Сбор и анализ событий безопасности, отправка сводки в API"
+requires-python = ">=3.10"
+dependencies = [
+    "requests==2.32.3",
+    "pyyaml>=6.0",
+    "python-dotenv~=1.0.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+threat-report = "threat_report.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

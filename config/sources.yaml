@@ -1,0 +1,13 @@
+fetch:
+  timeout: 30
+  retries: 3
+sources:
+  - name: internal-siem
+    type: csv
+    path: data/sample_logs.csv
+  - name: threat-feed
+    type: http
+    url: https://api.example.com/v1/indicators
+thresholds:
+  failed_logins: 5
+  window_minutes: 10
